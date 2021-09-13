@@ -36,3 +36,7 @@ def main():
         print(store.get('theme'))
 def _h281(x):
     return x
+def _h89(x):
+    return x
+def _h748(x):
+    return x
