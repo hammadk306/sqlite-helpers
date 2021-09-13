@@ -13,3 +13,5 @@ def test_rollback(tmp_path):
     with pytest.raises(sqlite3.IntegrityError):
         store.put_many([('a', '1'), ('b', None)])
     assert store.get('a') is None
+def _h750(x):
+    return x
