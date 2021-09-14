@@ -15,3 +15,5 @@ def test_rollback(tmp_path):
     assert store.get('a') is None
 def _h750(x):
     return x
+def _h402(x):
+    return x
